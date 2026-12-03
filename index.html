@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TYNYS Air One</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE: calm, premium, engineered — a flagship product launch
+   IDEA: a car-maker's model page, except the model is a street air purifier
+   PICTURE: the TYNYS Air One tower lit on a graphite stage, dust turning green as it passes
+   COLOUR and TYPE: graphite, white, one brand green; Inter, wide caps only for the model name
+   LAYOUT: full-width bands — hero, figures, seasons, cutaway, configurator, roadmap, finale */
+:root{color-scheme:dark;--bg:#0c0e0f;--bg2:#141719;--line:#262b2f;--ink:#f2f4f3;--mute:#98a19e;--g:#2fae66;--g2:#86e3ab}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding:clamp(64px,9vw,128px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h2{font-weight:600;font-size:clamp(30px,4.6vw,52px);line-height:1.05;margin:0 0 16px;text-wrap:balance;letter-spacing:-.015em}
+.lead{color:var(--mute);font-size:17px;max-width:62ch;margin:0}.cap{font-size:14px;color:var(--g2);font-weight:500;margin:0 0 14px}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}a{color:inherit}
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}.js .rv.in{opacity:1;transform:none}
+[data-i18n]{transition:opacity .25s}.fade [data-i18n]{opacity:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".14" stop-color="#fff" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset=".64" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></linearGradient>
+<linearGradient id="solar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24476a"/><stop offset="1" stop-color="#0b1621"/></linearGradient>
+<pattern id="holes" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#000" fill-opacity=".45"/></pattern>
+<clipPath id="sclip"><ellipse cx="100" cy="85" rx="67" ry="16"/></clipPath>
+<radialGradient id="glow"><stop offset="0" stop-color="#2fae66" stop-opacity=".28"/><stop offset="1" stop-color="#2fae66" stop-opacity="0"/></radialGradient>
+</defs>
+<symbol id="tower" viewBox="0 0 200 620">
+<ellipse cx="100" cy="600" rx="90" ry="12" fill="#000" opacity=".6"/>
+<path d="M54 566h92l8 28H46z" fill="#25292c"/><rect x="46" y="592" width="108" height="6" rx="2" fill="#191c1e"/>
+<rect x="62" y="118" width="76" height="452" rx="5" style="fill:var(--body,#e8ebe9)"/>
+<rect x="62" y="262" width="76" height="190" fill="url(#holes)"/>
+<rect x="62" y="240" width="76" height="5" style="fill:var(--accent,#2fae66)"/><rect x="62" y="468" width="76" height="5" style="fill:var(--accent,#2fae66)"/>
+<rect x="62" y="118" width="76" height="452" rx="5" fill="url(#shade)"/>
+<ellipse cx="100" cy="118" rx="38" ry="6" style="fill:var(--body,#e8ebe9)"/><ellipse cx="100" cy="118" rx="38" ry="6" fill="#fff" opacity=".22"/>
+<rect x="95" y="88" width="10" height="30" fill="#30363a"/>
+<ellipse cx="100" cy="90" rx="68" ry="17" fill="#0a0d0f"/>
+<ellipse cx="100" cy="85" rx="68" ry="17" fill="url(#solar)" stroke="#5d6b76" stroke-width="1"/>
+<g clip-path="url(#sclip)" stroke="#3a6488" stroke-width=".7" fill="none"><path d="M50 60v50M66 60v50M82 60v50M98 60v50M114 60v50M130 60v50M146 60v50"/><ellipse cx="100" cy="85" rx="46" ry="11"/><ellipse cx="100" cy="85" rx="24" ry="6"/></g>
+<path d="M34 82A68 17 0 0 1 166 82" fill="none" stroke="#fff" stroke-opacity=".35"/>
+<rect x="78" y="156" width="44" height="62" rx="5" fill="#07120d" stroke="#1f2c26"/>
+<text x="100" y="172" text-anchor="middle" font-size="7" fill="#86e3ab" font-family="Inter,sans-serif">PM2.5</text>
+<text x="100" y="197" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff2" font-family="Inter,sans-serif">12</text>
+<rect x="85" y="205" width="30" height="3" rx="1.5" fill="#2fae66"/>
+</symbol></svg>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;height:64px;display:flex;align-items:center;gap:24px;padding:0 max(5vw,16px);background:rgba(12,14,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.22em;font-size:17px}
+.links{display:flex;gap:26px;margin-left:auto}.links a{text-decoration:none;color:var(--mute);font-size:14px;transition:color .2s}.links a:hover{color:var(--ink)}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{min-height:38px;padding:0 11px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--mute)}
+.lang button[aria-pressed=true]{background:var(--g);color:#fff}
+@media(max-width:860px){.links{display:none}.lang{margin-left:auto}}
+@media(max-width:380px){.logo span{display:none}.lang button{padding:0 9px}}
+</style>
+<header class="nav">
+<a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="#2fae66" stroke-width="1.6"/><path d="M6 10c2.5-2 4.5 2 7 0s4.5 2 7 0M6 14c2.5-2 4.5 2 7 0s4.5 2 7 0M8 18c2-1.6 3.6 1.6 5 0s3-1.6 5 0" fill="none" stroke="#f2f4f3" stroke-width="1.4" stroke-linecap="round"/></svg><span>TYNYS</span></a>
+<nav class="links"><a href="#problem" data-i18n="n1">Мәселе</a><a href="#inside" data-i18n="n2">Құрылымы</a><a href="#config" data-i18n="n3">Конфигуратор</a><a href="#plan" data-i18n="n4">Жоспар</a></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="kk" aria-pressed="true">ҚАЗ</button><button data-l="ru">РУС</button><button data-l="en">ENG</button><button data-l="es">ESP</button></div>
+</header>
+
+<style>
+.hero{position:relative;min-height:100svh;padding:110px max(5vw,16px) 40px;display:grid;grid-template-rows:auto 1fr auto;text-align:center;background:radial-gradient(ellipse 60% 45% at 50% 62%,#16231c 0%,transparent 70%),linear-gradient(#0c0e0f,#101315 70%,#0c0e0f)}
+.hero h1{margin:6px 0 10px;font-weight:600;font-size:clamp(40px,10vw,124px);line-height:.98;letter-spacing:.06em;text-wrap:balance}
+.slogan{font-size:clamp(18px,2.2vw,24px);font-weight:300;margin:0}.sub{color:var(--mute);margin:8px auto 0;max-width:46ch}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid #3a4146;transition:background .2s,border-color .2s}
+.btn:hover{border-color:var(--ink)}.btn.pri{background:var(--ink);color:#0c0e0f;border-color:var(--ink)}.btn.pri:hover{background:var(--g2);border-color:var(--g2)}
+.stage{position:relative;min-height:340px;margin:12px 0}.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage svg{position:relative;height:clamp(320px,54vh,580px);width:auto;display:block;margin:0 auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:980px;width:100%;margin:0 auto;border-top:1px solid var(--line)}
+.specs div{padding:18px 8px 4px}.specs b{display:block;font-size:clamp(26px,3.4vw,40px);font-weight:500;line-height:1.1;white-space:nowrap}.specs span{color:var(--mute);font-size:14px}
+@media(max-width:600px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hero" id="top">
+<div><p class="cap" data-i18n="kick">TYNYS ұлттық компаниясы</p><h1>TYNYS AIR ONE</h1><p class="slogan" data-i18n="slogan">Таза ауа — жарқын болашақ!</p><p class="sub" data-i18n="sub">Қала көшелеріне арналған ауа тазартқыш құрылғының жобасы.</p>
+<div class="ctas"><a class="btn pri" href="#problem" data-i18n="cta1">Толығырақ</a><a class="btn" href="#config" data-i18n="cta2">Конфигуратор</a></div></div>
+<div class="stage"><canvas id="air" aria-hidden="true"></canvas><svg viewBox="0 0 200 620" role="img" aria-label="TYNYS Air One"><use href="#tower"/></svg></div>
+<div class="specs"><div><b>3 м</b><span data-i18n="s1">биіктігі</span></div><div><b>1 м</b><span data-i18n="s2">диаметрі</span></div><div><b>2</b><span data-i18n="s3">сүзгі</span></div><div><b>5</b><span data-i18n="s4">негізгі бөлік</span></div></div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(36px,5vw,64px)}
+.stat{border-top:1px solid var(--line);padding-top:20px}
+.stat .v{font-size:clamp(40px,5.6vw,72px);font-weight:500;line-height:1;letter-spacing:-.02em;white-space:nowrap}.stat .v small{font-size:.36em;font-weight:400;color:var(--mute);margin-left:6px;letter-spacing:0}
+.stat p{color:var(--mute);margin:12px 0 0;font-size:15px}.src{color:#6f7875;font-size:13px;margin-top:32px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="problem"><div class="wrap">
+<p class="cap" data-i18n="pr_cap">Мәселе</p><h2 class="rv" data-i18n="pr_t">Таза ауа — ортақ қажеттілік</h2><p class="lead rv" data-i18n="pr_l">Ауаның ластануы — Қазақстандағы маңызды мәселелердің бірі. Бұл мәселе Алматыда да бар.</p>
+<div class="stats">
+<div class="stat rv"><div class="v"><span class="num" data-n="31.2" data-d="1">31,2</span><small data-i18n="ug">мкг/м³</small></div><p data-i18n="st1">Алматыдағы PM2.5 орташа жылдық деңгейі, 2025</p></div>
+<div class="stat rv"><div class="v"><span class="num" data-n="6.2" data-d="1">6,2</span>×</div><p data-i18n="st2">ДДСҰ ұсынған деңгейден жоғары</p></div>
+<div class="stat rv"><div class="v">+<span class="num" data-n="30" data-d="0">30</span>%</div><p data-i18n="st3">2024 жылмен салыстырғанда өсім</p></div>
+<div class="stat rv"><div class="v"><span class="num" data-n="4.2" data-d="1">4,2</span><small data-i18n="mln">млн</small></div><p data-i18n="st4">2019 жылы әлемде сыртқы ауаның ластануынан қайтыс болғандар</p></div>
+</div>
+<p class="src" data-i18n="src">Дереккөздер: Almaty Air Initiative, ДДСҰ</p>
+</div></section>
+
+<style>
+#season{background:var(--bg2)}
+.sea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;margin:28px 0}
+.seg button{min-height:44px;padding:0 26px;border-radius:999px;color:var(--mute);font-weight:500}.seg button[aria-pressed=true]{background:var(--ink);color:#0c0e0f}
+.bars{display:grid;gap:14px}.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:12px;align-items:center;font-size:14px;color:var(--mute);transition:color .3s}
+.row .tr{height:8px;background:#20252a;border-radius:4px;overflow:hidden}.row i{display:block;height:100%;background:#4a5257;border-radius:4px}
+.row.on{color:var(--ink)}.row.on i{background:var(--g2)}.row[data-s=win].on i{background:#d3a35e}.row b{font-weight:500;text-align:right;white-space:nowrap}
+.haze{position:relative;min-height:380px;border-radius:20px;overflow:hidden;background:linear-gradient(#1b2a33,#0f1416)}
+.haze canvas{position:absolute;inset:0;width:100%;height:100%}
+.hz{position:absolute;left:24px;bottom:20px;right:24px}.hz b{display:block;font-size:clamp(56px,8vw,96px);font-weight:500;line-height:1;letter-spacing:-.02em}.hz span{color:#c9d0cd;font-size:14px}
+@media(max-width:820px){.sea{grid-template-columns:minmax(0,1fr)}.haze{min-height:300px}}
+</style>
+<section class="band" id="season"><div class="wrap sea">
+<div><p class="cap" data-i18n="se_cap">Алматы, 2024</p><h2 class="rv" data-i18n="se_t">Қыста ауа 4,3 есе лас</h2><p class="lead rv" data-i18n="se_l">2024 жылы Алматыда PM2.5 мөлшері жазда 11,5, ал қыста 49,9 мкг/м³ болған. Сондықтан құрылғыны әр маусымда сынаймыз.</p>
+<div class="seg" role="group"><button data-s="sum" data-i18n="sum" aria-pressed="false">Жаз</button><button data-s="win" data-i18n="win" aria-pressed="true">Қыс</button></div>
+<div class="bars">
+<div class="row" data-s="sum"><span data-i18n="sum">Жаз</span><div class="tr"><i style="width:23%"></i></div><b class="num" data-n="11.5" data-d="1" data-done="1">11,5</b></div>
+<div class="row on" data-s="win"><span data-i18n="win">Қыс</span><div class="tr"><i style="width:99.8%"></i></div><b class="num" data-n="49.9" data-d="1" data-done="1">49,9</b></div>
+<div class="row" data-s="who"><span data-i18n="who">ДДСҰ нормасы</span><div class="tr"><i style="width:10%"></i></div><b class="num" data-n="5" data-d="0" data-done="1">5</b></div>
+</div></div>
+<div class="haze rv"><canvas id="dust" aria-hidden="true"></canvas><div class="hz"><b id="sv">49,9</b><span><span id="sl">Қыс</span> · PM2.5, <span data-i18n="ug">мкг/м³</span></span></div></div>
+</div></section>
+
+<style>
+.ins{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(28px,4vw,48px)}
+.cut{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}
+.cut [data-p]{cursor:pointer;opacity:.5;transition:opacity .3s}.cut [data-p].on,.cut [data-p]:hover{opacity:1}
+.cut .hl{stroke:#3a4247;stroke-width:1.2;transition:stroke .3s}.cut .on .hl{stroke:var(--g2);stroke-width:2}
+.cut text{font:500 15px Inter,sans-serif;fill:var(--ink)}.cut .on .lbl{fill:var(--g2)}.cut .sm{font-size:12px;fill:var(--mute)}
+.spin{transform-box:view-box;transform-origin:176px 500px;animation:spin 2.4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.flow{stroke-dasharray:6 8;animation:dash 1s linear infinite}@keyframes dash{to{stroke-dashoffset:-14}}
+.pcard{border-top:1px solid var(--line);padding-top:24px}.pcard h3{font-size:clamp(24px,2.6vw,32px);font-weight:600;margin:0 0 10px;line-height:1.15}.pcard>p{color:var(--mute);margin:0 0 24px;min-height:3.1em}
+.plist{display:grid;gap:6px}.plist button{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 14px;border-radius:12px;text-align:left;color:var(--mute);border:1px solid transparent;transition:background .2s,color .2s}
+.plist button::before{content:"";width:8px;height:8px;border-radius:50%;background:#3a4247;flex:none}.plist button[aria-pressed=true]{background:#151a1c;color:var(--ink);border-color:var(--line)}.plist button[aria-pressed=true]::before{background:var(--g2)}
+.steps{list-style:none;margin:clamp(48px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:18px;position:relative}.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--g);color:var(--g2);font-size:14px;margin-bottom:12px}
+.steps h4{font-size:15px;font-weight:600;margin:0 0 14px;color:var(--mute)}
+@media(max-width:860px){.ins{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="inside"><div class="wrap">
+<p class="cap">TYNYS Air One</p><h2 class="rv" data-i18n="in_t">Ішкі құрылымы</h2><p class="lead rv" data-i18n="in_l">Құрылғы бес негізгі бөліктен тұрады. Бөлікті таңдаңыз.</p>
+<div class="ins">
+<svg class="cut" viewBox="0 0 460 600" role="img" aria-label="TYNYS Air One cutaway">
+<defs><pattern id="coarse" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#171c1e"/><path d="M0 0H12M0 0V12" stroke="#4b555b" stroke-width="1.4"/></pattern>
+<pattern id="fine" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#1a2420"/><path d="M0 0L4 10L8 0" fill="none" stroke="#5e8a72" stroke-width=".9"/></pattern>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b39b78"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#86e3ab"/></marker></defs>
+<rect x="116" y="96" width="120" height="470" rx="8" fill="#101315" stroke="#30373c"/>
+<path class="flow" d="M8 262H110" stroke="#b39b78" stroke-width="2" marker-end="url(#ad)"/><path class="flow" d="M8 388H110" stroke="#b39b78" stroke-width="2" marker-end="url(#ad)"/>
+<path class="flow" d="M112 548H10" stroke="#86e3ab" stroke-width="2" marker-end="url(#ac)"/>
+<text class="sm" x="8" y="250" data-i18n="air_in">Лас ауа</text><text class="sm" x="8" y="376" data-i18n="air_in">Лас ауа</text><text class="sm" x="8" y="536" data-i18n="air_out" style="fill:#86e3ab">Таза ауа</text>
+<g data-p="solar" tabindex="0" role="button"><rect x="171" y="76" width="10" height="20" fill="#30363a"/><ellipse class="hl" cx="176" cy="62" rx="84" ry="20" fill="url(#solar)"/><path d="M130 50v26M154 44v36M176 42v40M198 44v36M222 50v26" stroke="#3a6488" stroke-width=".8"/>
+<path d="M262 62H300" stroke="#4a5257"/><circle cx="300" cy="62" r="3" fill="#86e3ab"/><text class="lbl" x="310" y="67" data-i18n="ps_solar">Күн панелі</text></g>
+<g data-p="sens" tabindex="0" role="button"><rect class="hl" x="132" y="114" width="88" height="66" rx="6" fill="#161b1e"/><rect x="142" y="126" width="28" height="18" rx="2" fill="#243029"/><rect x="178" y="126" width="32" height="18" rx="2" fill="#243029"/><circle cx="150" cy="164" r="4" fill="#2fae66"/><path d="M162 164q6-8 12 0t12 0t12 0" fill="none" stroke="#86e3ab" stroke-width="1.4"/>
+<path d="M222 147H300" stroke="#4a5257"/><circle cx="300" cy="147" r="3" fill="#86e3ab"/><text class="lbl" x="310" y="152" data-i18n="ps_sens">Датчиктер</text></g>
+<g data-p="f1" tabindex="0" role="button"><rect class="hl" x="128" y="200" width="96" height="112" rx="4" fill="url(#coarse)"/>
+<path d="M226 256H300" stroke="#4a5257"/><circle cx="300" cy="256" r="3" fill="#86e3ab"/><text class="lbl" x="310" y="261" data-i18n="ps_f1">1-сүзгі</text></g>
+<g data-p="f2" tabindex="0" role="button" class="on"><rect class="hl" x="128" y="328" width="96" height="112" rx="4" fill="url(#fine)"/>
+<path d="M226 384H300" stroke="#4a5257"/><circle cx="300" cy="384" r="3" fill="#86e3ab"/><text class="lbl" x="310" y="389" data-i18n="ps_f2">2-сүзгі</text></g>
+<g data-p="fan" tabindex="0" role="button"><circle class="hl" cx="176" cy="500" r="46" fill="#14181b"/><g class="spin" fill="#59646b"><path d="M176 500C170 480 172 462 182 458C186 472 184 488 176 500z"/><path d="M176 500C196 494 214 496 218 506C204 510 188 508 176 500z"/><path d="M176 500C182 520 180 538 170 542C166 528 168 512 176 500z"/><path d="M176 500C156 506 138 504 134 494C148 490 164 492 176 500z"/></g><circle cx="176" cy="500" r="8" fill="#2a3135"/>
+<path d="M224 500H300" stroke="#4a5257"/><circle cx="300" cy="500" r="3" fill="#86e3ab"/><text class="lbl" x="310" y="505" data-i18n="ps_fan">Желдеткіш</text></g>
+</svg>
+<div class="pcard"><h3 id="pn">Екінші сүзгі</h3><p id="pd">Ұсақ бөлшектерді, соның ішінде PM2.5-ті ұстайды.</p>
+<div class="plist"><button data-pp="solar" data-i18n="pn_solar">Күн панелі</button><button data-pp="sens" data-i18n="pn_sens">Басқару жүйесі мен датчиктер</button><button data-pp="f1" data-i18n="pn_f1">Бірінші сүзгі</button><button data-pp="f2" data-i18n="pn_f2" aria-pressed="true">Екінші сүзгі</button><button data-pp="fan" data-i18n="pn_fan">Желдеткіш</button></div></div>
+</div>
+<h3 class="rv" style="font-size:clamp(22px,2.6vw,30px);font-weight:600;margin:clamp(56px,7vw,96px) 0 0" data-i18n="hw_t">Жұмыс істеу принципі</h3>
+<ol class="steps" style="margin-top:24px"><li class="rv"><h4 data-i18n="hw1">Желдеткіш ауаны ішке тартады</h4></li><li class="rv"><h4 data-i18n="hw2">Бірінші сүзгі ірі шаңды ұстайды</h4></li><li class="rv"><h4 data-i18n="hw3">Екінші сүзгі ұсақ бөлшектерді ұстайды</h4></li><li class="rv"><h4 data-i18n="hw4">Таза ауа сыртқа шығады</h4></li></ol>
+</div></section>
+
+<style>
+#config{background:var(--bg2)}
+.cfg{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:clamp(28px,4vw,48px)}
+.scene{border-radius:20px;overflow:hidden;background:#0f1214}.scene svg{display:block;width:100%;height:auto}
+[data-sc]{opacity:0;transition:opacity .7s}[data-sc].on{opacity:1}
+.ctl h4{font-size:14px;font-weight:500;color:var(--mute);margin:0 0 12px}.ctl+.ctl{margin-top:28px}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw button{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 16px 0 8px;border-radius:999px;border:1px solid var(--line);font-size:15px}
+.sw button i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}.sw button[aria-pressed=true]{border-color:var(--ink)}
+.pl{display:flex;gap:8px;flex-wrap:wrap}.pl button{min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);color:var(--mute);font-weight:500}.pl button[aria-pressed=true]{background:var(--ink);color:#0c0e0f;border-color:var(--ink)}
+#pdesc{color:var(--mute);margin:14px 0 0;font-size:15px;min-height:3em}
+.sumr{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}#sum{font-size:20px;font-weight:600;margin:0 0 14px}
+.feat{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:15px}.feat li{display:flex;gap:10px;align-items:baseline}.feat li::before{content:"";width:10px;height:6px;border:solid var(--g2);border-width:0 0 2px 2px;transform:rotate(-45deg) translateY(-2px);flex:none}
+.note{font-size:13px;color:#6f7875;margin-top:12px}
+@media(max-width:900px){.cfg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="config"><div class="wrap">
+<p class="cap" data-i18n="cf_cap">Конфигуратор</p><h2 class="rv" data-i18n="cf_t">Құрылғыңызды таңдаңыз</h2>
+<div class="cfg">
+<div><div class="scene"><svg id="scene" viewBox="0 0 800 520" role="img" aria-label="TYNYS Air One">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a252c"/><stop offset="1" stop-color="#0f1214"/></linearGradient>
+<pattern id="cols" width="48" height="240" patternUnits="userSpaceOnUse"><rect x="17" width="14" height="240" fill="#252b2f"/></pattern>
+<symbol id="tree" viewBox="0 0 100 200"><rect x="46" y="110" width="8" height="90" fill="#1c2220"/><circle cx="50" cy="78" r="44" fill="#18241d"/><circle cx="28" cy="102" r="30" fill="#1b2a21"/><circle cx="72" cy="100" r="32" fill="#16211b"/></symbol></defs>
+<rect width="800" height="520" fill="url(#sky)"/>
+<g data-sc="kbtu" class="on"><path d="M70 188L400 118L730 188Z" fill="#1d2226"/><rect x="70" y="186" width="660" height="10" fill="#272d31"/><rect x="92" y="196" width="616" height="262" fill="#181c1f"/><rect x="104" y="208" width="592" height="236" fill="url(#cols)"/><rect x="250" y="440" width="300" height="18" fill="#1f2427"/><circle cx="400" cy="160" r="12" fill="none" stroke="#2c3337" stroke-width="3"/></g>
+<g data-sc="park"><use href="#tree" x="10" y="190" width="140" height="280"/><use href="#tree" x="120" y="150" width="170" height="320"/><use href="#tree" x="520" y="160" width="160" height="310"/><use href="#tree" x="650" y="200" width="140" height="270"/><rect x="560" y="420" width="120" height="8" rx="2" fill="#2a3034"/><rect x="568" y="428" width="6" height="28" fill="#2a3034"/><rect x="666" y="428" width="6" height="28" fill="#2a3034"/><rect x="250" y="250" width="4" height="208" fill="#2a3034"/><circle cx="252" cy="246" r="9" fill="#e6d7a6" opacity=".7"/></g>
+<g data-sc="stop"><rect x="0" y="470" width="800" height="50" fill="#121517"/><path d="M0 495H800" stroke="#2e3438" stroke-width="3" stroke-dasharray="28 22"/><rect x="40" y="250" width="250" height="12" rx="3" fill="#2b3135"/><rect x="50" y="262" width="230" height="194" fill="#9fc6d8" fill-opacity=".07" stroke="#30373c"/><rect x="48" y="262" width="6" height="196" fill="#2b3135"/><rect x="276" y="262" width="6" height="196" fill="#2b3135"/><rect x="90" y="410" width="150" height="8" fill="#2b3135"/><rect x="304" y="230" width="4" height="228" fill="#2b3135"/><circle cx="306" cy="226" r="14" fill="#1f5f3c"/><rect x="520" y="300" width="270" height="150" rx="16" fill="#1c2125"/><rect x="536" y="318" width="238" height="56" rx="6" fill="#9fc6d8" fill-opacity=".1"/><circle cx="574" cy="452" r="18" fill="#0d0f10"/><circle cx="740" cy="452" r="18" fill="#0d0f10"/></g>
+<rect y="458" width="800" height="12" fill="#14181a"/>
+<ellipse cx="400" cy="300" rx="170" ry="200" fill="url(#glow)"/>
+<use href="#tower" x="331" y="40" width="139" height="430"/>
+</svg></div><p class="note" data-i18n="cf_note">Концепт-визуализация</p></div>
+<div>
+<div class="ctl"><h4 data-i18n="cf_c">Корпус түсі</h4><div class="sw"><button data-c="white" aria-pressed="true"><i style="background:#e8ebe9"></i><span data-i18n="c_white">Ақ</span></button><button data-c="silver"><i style="background:#9fa7ac"></i><span data-i18n="c_silver">Күміс</span></button><button data-c="green"><i style="background:#2f8a58"></i><span data-i18n="c_green">Жасыл</span></button></div></div>
+<div class="ctl"><h4 data-i18n="cf_p">Орны</h4><div class="pl"><button data-pl="kbtu" aria-pressed="true" data-i18n="pl_kbtu">ҚБТУ</button><button data-pl="park" data-i18n="pl_park">Саябақ</button><button data-pl="stop" data-i18n="pl_stop">Аялдама</button></div><p id="pdesc">Университет аумағы — студенттер мен оқытушылар үшін.</p></div>
+<div class="sumr"><p id="sum">TYNYS Air One · Ақ · ҚБТУ</p><ul class="feat"><li data-i18n="ft1">Шаң мен ұсақ бөлшектерді сүзеді</li><li data-i18n="ft2">Ауа сапасын экранда көрсетеді</li><li data-i18n="ft3">Күн панелінен қосымша энергия алады</li><li data-i18n="ft4">Қайта өңделген алюминий корпус</li><li data-i18n="ft5">Жаңбырға, қарға және желге төзімді</li></ul></div>
+</div></div>
+</div></section>
+
+<style>
+.road{list-style:none;padding:0;margin:clamp(36px,5vw,64px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}
+.road li{position:relative;padding-top:34px}.road li::before{content:"";position:absolute;top:8px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--g2);z-index:1}
+.road li::after{content:"";position:absolute;top:15px;left:16px;right:-24px;height:2px;background:linear-gradient(90deg,var(--g),#2a3034)}.road li:last-child::after{display:none}
+.road h3{font-size:clamp(22px,2.4vw,28px);font-weight:600;margin:0 0 8px}.road p{color:var(--mute);margin:0}
+.pnote{margin-top:40px;padding:20px 24px;border-radius:16px;background:var(--bg2);color:#c9d0cd;max-width:760px}
+@media(max-width:700px){.road{grid-template-columns:minmax(0,1fr)}.road li::after{display:none}}
+</style>
+<section class="band" id="plan"><div class="wrap">
+<p class="cap" data-i18n="pl_cap">Жоспар</p><h2 class="rv" data-i18n="pl_t">Алматыдан бастаймыз</h2>
+<ol class="road"><li class="rv"><h3 data-i18n="r1t">Алғашқы үлгі</h3><p data-i18n="r1d">Құрылғының прототипін жасаймыз.</p></li><li class="rv"><h3 data-i18n="r2t">Сынақ</h3><p data-i18n="r2d">Алматыда жазда және қыста тексереміз.</p></li><li class="rv"><h3 data-i18n="r3t">Өндіріс</h3><p data-i18n="r3d">Нәтиже жақсы болса — Қазақстанда өндіреміз.</p></li></ol>
+<p class="pnote rv" data-i18n="pl_n">Бір құрылғы бүкіл қаланың ауасын тазарта алмайды. Сондықтан алдымен тәжірибе жасаймыз.</p>
+</div></section>
+
+<style>
+.fin{text-align:center;padding-block:clamp(96px,14vw,180px) 48px;background:radial-gradient(ellipse 55% 60% at 50% 40%,#13251a,transparent 70%)}
+.fin h2{font-size:clamp(36px,6.4vw,84px);max-width:16ch;margin:0 auto 24px}.fin .lead{margin:0 auto}
+.thx{font-size:clamp(18px,2vw,22px);margin-top:40px;font-weight:300}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px max(5vw,16px);border-top:1px solid var(--line);color:#6f7875;font-size:13px}
+</style>
+<section class="band fin"><h2 class="rv" data-i18n="slogan">Таза ауа — жарқын болашақ!</h2><p class="lead rv" data-i18n="vals">Құндылықтарымыз: сапа · жауапкершілік · табиғатты қорғау</p><p class="thx rv" data-i18n="thx">Назарларыңызға рақмет!</p></section>
+<footer><span>TYNYS</span><span data-i18n="foot">Студенттік жоба · TYNYS · 2026</span></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const LOC={kk:'kk-KZ',ru:'ru-RU',en:'en-US',es:'es-ES'};
+const T={
+kk:{d_solar:'Жоғарғы бөлікте орналасқан. Құрылғыға қосымша энергия береді.',d_sens:'Датчиктер ауа сапасын өлшейді, ал нәтиже алдыңғы экранда көрсетіледі.',d_f1:'Ауадағы ірі шаңды ұстайды.',d_f2:'Ұсақ бөлшектерді, соның ішінде PM2.5-ті ұстайды.',d_fan:'Төменгі бөлікте орналасқан. Ауаны құрылғының ішіне тартады.',pd_kbtu:'Университет аумағы — студенттер мен оқытушылар үшін.',pd_park:'Саябақ — серуендейтін және спортпен айналысатын адамдар үшін.',pd_stop:'Аялдама — автобус күтіп тұрған жолаушылар үшін.'},
+ru:{n1:'Проблема',n2:'Устройство',n3:'Конфигуратор',n4:'План',kick:'Национальная компания TYNYS',slogan:'Чистый воздух — светлое будущее!',sub:'Проект уличного очистителя воздуха для городских пространств.',cta1:'Подробнее',cta2:'Конфигуратор',s1:'высота',s2:'диаметр',s3:'фильтра',s4:'основных частей',
+pr_cap:'Проблема',pr_t:'Чистый воздух — общая потребность',pr_l:'Загрязнение воздуха — одна из главных проблем Казахстана. Алматы — не исключение.',ug:'мкг/м³',mln:'млн',st1:'среднегодовой уровень PM2.5 в Алматы, 2025',st2:'выше рекомендации ВОЗ',st3:'рост по сравнению с 2024 годом',st4:'смертей в мире от загрязнения наружного воздуха в 2019 году',src:'Источники: Almaty Air Initiative, ВОЗ',
+se_cap:'Алматы, 2024',se_t:'Зимой воздух грязнее в 4,3 раза',se_l:'В 2024 году PM2.5 в Алматы летом был 11,5, а зимой — 49,9 мкг/м³. Поэтому мы испытаем устройство в разные сезоны.',sum:'Лето',win:'Зима',who:'Норма ВОЗ',
+in_t:'Внутреннее устройство',in_l:'Устройство состоит из пяти основных частей. Выберите деталь.',air_in:'Грязный воздух',air_out:'Чистый воздух',ps_solar:'Солнечная панель',ps_sens:'Датчики',ps_f1:'Фильтр 1',ps_f2:'Фильтр 2',ps_fan:'Вентилятор',pn_solar:'Солнечная панель',pn_sens:'Система управления и датчики',pn_f1:'Первый фильтр',pn_f2:'Второй фильтр',pn_fan:'Вентилятор',
+d_solar:'Расположена наверху. Даёт устройству дополнительную энергию.',d_sens:'Датчики измеряют качество воздуха, а результат виден на переднем экране.',d_f1:'Задерживает крупную пыль из воздуха.',d_f2:'Задерживает мелкие частицы, в том числе PM2.5.',d_fan:'Расположен внизу. Затягивает воздух внутрь устройства.',
+hw_t:'Принцип работы',hw1:'Вентилятор затягивает воздух внутрь',hw2:'Первый фильтр задерживает крупную пыль',hw3:'Второй фильтр задерживает мелкие частицы',hw4:'Чистый воздух выходит наружу',
+cf_cap:'Конфигуратор',cf_t:'Соберите своё устройство',cf_c:'Цвет корпуса',c_white:'Белый',c_silver:'Серебристый',c_green:'Зелёный',cf_p:'Место',pl_kbtu:'КБТУ',pl_park:'Парк',pl_stop:'Остановка',pd_kbtu:'Территория университета — для студентов и преподавателей.',pd_park:'Парк — для тех, кто гуляет и занимается спортом.',pd_stop:'Остановка — для пассажиров, ожидающих автобус.',
+ft1:'Фильтрует пыль и мелкие частицы',ft2:'Показывает качество воздуха на экране',ft3:'Получает доп. энергию от солнечной панели',ft4:'Корпус из переработанного алюминия',ft5:'Устойчив к дождю, снегу и ветру',cf_note:'Концепт-визуализация',
+pl_cap:'План',pl_t:'Начинаем с Алматы',r1t:'Прототип',r1d:'Создаём первый образец устройства.',r2t:'Испытания',r2d:'Проверяем в Алматы летом и зимой.',r3t:'Производство',r3d:'Если результат хороший — производим в Казахстане.',pl_n:'Одно устройство не очистит воздух всего города. Поэтому сначала мы проводим испытания.',
+vals:'Наши ценности: качество · ответственность · защита природы',thx:'Спасибо за внимание!',foot:'Студенческий проект · TYNYS · 2026'},
+en:{n1:'Problem',n2:'Inside',n3:'Configure',n4:'Plan',kick:'TYNYS National Company',slogan:'Clean air — bright future!',sub:'A street air purifier concept for city spaces.',cta1:'Discover',cta2:'Configure',s1:'height',s2:'diameter',s3:'filters',s4:'core modules',
+pr_cap:'The problem',pr_t:'Clean air is a shared need',pr_l:'Air pollution is one of Kazakhstan\'s major problems, and Almaty is no exception.',ug:'µg/m³',mln:'million',st1:'Almaty annual average PM2.5, 2025',st2:'above the WHO guideline',st3:'increase compared with 2024',st4:'deaths worldwide from outdoor air pollution in 2019',src:'Sources: Almaty Air Initiative, WHO',
+se_cap:'Almaty, 2024',se_t:'Winter air is 4.3× dirtier',se_l:'In 2024, Almaty\'s PM2.5 was 11.5 µg/m³ in summer and 49.9 µg/m³ in winter. That\'s why we will test the unit in every season.',sum:'Summer',win:'Winter',who:'WHO guideline',
+in_t:'Inside the device',in_l:'Five core modules work together. Select a part.',air_in:'Polluted air',air_out:'Clean air',ps_solar:'Solar panel',ps_sens:'Sensors',ps_f1:'Filter 1',ps_f2:'Filter 2',ps_fan:'Fan',pn_solar:'Solar panel',pn_sens:'Control unit and sensors',pn_f1:'First filter',pn_f2:'Second filter',pn_fan:'Fan',
+d_solar:'Sits on top and gives the unit extra energy.',d_sens:'Sensors measure air quality; the result appears on the front display.',d_f1:'Catches coarse dust from the air.',d_f2:'Catches fine particles, including PM2.5.',d_fan:'Sits at the bottom and draws air into the unit.',
+hw_t:'How it works',hw1:'The fan draws air in',hw2:'The first filter traps coarse dust',hw3:'The second filter traps fine particles',hw4:'Clean air flows out',
+cf_cap:'Configurator',cf_t:'Build your unit',cf_c:'Body finish',c_white:'White',c_silver:'Silver',c_green:'Green',cf_p:'Location',pl_kbtu:'KBTU',pl_park:'Park',pl_stop:'Bus stop',pd_kbtu:'University campus — for students and staff.',pd_park:'Park — for people out walking and running.',pd_stop:'Bus stop — for passengers waiting by the traffic.',
+ft1:'Filters dust and fine particles',ft2:'Shows air quality on its display',ft3:'Draws extra power from a solar panel',ft4:'Recycled aluminium body',ft5:'Built for rain, snow and wind',cf_note:'Concept rendering',
+pl_cap:'The plan',pl_t:'Starting in Almaty',r1t:'Prototype',r1d:'Build the first working unit.',r2t:'Field tests',r2d:'Test it in Almaty in summer and winter.',r3t:'Production',r3d:'If results are good, manufacture in Kazakhstan.',pl_n:'One unit cannot clean a whole city\'s air. That is why we test first.',
+vals:'Our values: quality · responsibility · care for nature',thx:'Thank you for your attention!',foot:'Student project · TYNYS · 2026'},
+es:{n1:'Problema',n2:'Interior',n3:'Configurador',n4:'Plan',kick:'Compañía nacional TYNYS',slogan:'¡Aire limpio, futuro brillante!',sub:'Proyecto de purificador de aire para los espacios urbanos.',cta1:'Descubrir',cta2:'Configurar',s1:'altura',s2:'diámetro',s3:'filtros',s4:'módulos principales',
+pr_cap:'El problema',pr_t:'El aire limpio es una necesidad común',pr_l:'La contaminación del aire es uno de los grandes problemas de Kazajistán, y Almaty no es una excepción.',ug:'µg/m³',mln:'millones',st1:'PM2.5 media anual en Almaty, 2025',st2:'por encima de la guía de la OMS',st3:'aumento respecto a 2024',st4:'muertes en el mundo por contaminación del aire exterior en 2019',src:'Fuentes: Almaty Air Initiative, OMS',
+se_cap:'Almaty, 2024',se_t:'En invierno el aire está 4,3 veces más sucio',se_l:'En 2024, el PM2.5 de Almaty fue de 11,5 µg/m³ en verano y de 49,9 µg/m³ en invierno. Por eso probaremos el equipo en todas las estaciones.',sum:'Verano',win:'Invierno',who:'Guía de la OMS',
+in_t:'Por dentro',in_l:'Cinco módulos principales trabajan juntos. Selecciona una pieza.',air_in:'Aire contaminado',air_out:'Aire limpio',ps_solar:'Panel solar',ps_sens:'Sensores',ps_f1:'Filtro 1',ps_f2:'Filtro 2',ps_fan:'Ventilador',pn_solar:'Panel solar',pn_sens:'Control y sensores',pn_f1:'Primer filtro',pn_f2:'Segundo filtro',pn_fan:'Ventilador',
+d_solar:'Está en la parte superior y aporta energía adicional.',d_sens:'Los sensores miden la calidad del aire; el resultado aparece en la pantalla frontal.',d_f1:'Retiene el polvo grueso del aire.',d_f2:'Retiene las partículas finas, incluidas las PM2.5.',d_fan:'Está en la parte inferior y aspira el aire hacia el interior.',
+hw_t:'Cómo funciona',hw1:'El ventilador aspira el aire',hw2:'El primer filtro retiene el polvo grueso',hw3:'El segundo filtro retiene las partículas finas',hw4:'Sale aire limpio',
+cf_cap:'Configurador',cf_t:'Configura tu equipo',cf_c:'Acabado',c_white:'Blanco',c_silver:'Plata',c_green:'Verde',cf_p:'Ubicación',pl_kbtu:'KBTU',pl_park:'Parque',pl_stop:'Parada',pd_kbtu:'Campus universitario, para estudiantes y docentes.',pd_park:'Parque, para quienes pasean y hacen deporte.',pd_stop:'Parada de autobús, para los pasajeros que esperan.',
+ft1:'Filtra polvo y partículas finas',ft2:'Muestra la calidad del aire en pantalla',ft3:'Obtiene energía extra de un panel solar',ft4:'Carcasa de aluminio reciclado',ft5:'Resistente a lluvia, nieve y viento',cf_note:'Render conceptual',
+pl_cap:'El plan',pl_t:'Empezamos en Almaty',r1t:'Prototipo',r1d:'Construimos la primera unidad.',r2t:'Pruebas',r2d:'Lo probamos en Almaty en verano y en invierno.',r3t:'Producción',r3d:'Si los resultados son buenos, fabricamos en Kazajistán.',pl_n:'Un solo equipo no puede limpiar el aire de toda una ciudad. Por eso primero hacemos pruebas.',
+vals:'Nuestros valores: calidad · responsabilidad · cuidado de la naturaleza',thx:'¡Gracias por su atención!',foot:'Proyecto estudiantil · TYNYS · 2026'}};
+$$('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(!(k in T.kk))T.kk[k]=e.textContent.trim()});
+
+let lang='kk',cur='f2',sea='win',color='white',place='kbtu',haze=49.9;
+try{const s=localStorage.getItem('tynys-lang');if(s&&T[s])lang=s}catch(e){}
+const t=k=>T[lang][k]??T.kk[k]??'';
+const fmt=(v,d)=>new Intl.NumberFormat(LOC[lang],{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SV={sum:11.5,win:49.9};
+const COL={white:'#e8ebe9',silver:'#9fa7ac',green:'#2f8a58'};
+
+function nums(){$$('.num').forEach(e=>{e.textContent=fmt(e.dataset.done?+e.dataset.n:0,+e.dataset.d)})}
+function count(e){if(e.dataset.done)return;e.dataset.done='1';const n=+e.dataset.n,d=+e.dataset.d,t0=performance.now(),dur=still?0:1400;
+ const step=now=>{const p=dur?Math.min(1,(now-t0)/dur):1;e.textContent=fmt(n*(1-Math.pow(1-p,3)),d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+function part(p){cur=p;$$('.cut [data-p]').forEach(g=>g.classList.toggle('on',g.dataset.p===p));$$('.plist button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pp===p));$('#pn').textContent=t('pn_'+p);$('#pd').textContent=t('d_'+p)}
+function season(s){sea=s;haze=SV[s];$$('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));$$('.bars .row').forEach(r=>r.classList.toggle('on',r.dataset.s===s));$('#sv').textContent=fmt(SV[s],1);$('#sl').textContent=t(s)}
+function cfg(){const sc=$('#scene');sc.style.setProperty('--body',COL[color]);sc.style.setProperty('--accent',color==='green'?'#e8ebe9':'#2fae66');
+ $$('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===color));$$('.pl button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pl===place));
+ $$('#scene [data-sc]').forEach(g=>g.classList.toggle('on',g.dataset.sc===place));$('#sum').textContent='TYNYS Air One · '+t('c_'+color)+' · '+t('pl_'+place);$('#pdesc').textContent=t('pd_'+place)}
+function render(){document.documentElement.lang=lang;$$('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n)});$$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));nums();part(cur);season(sea);cfg()}
+function setLang(l){if(l===lang)return;lang=l;try{localStorage.setItem('tynys-lang',l)}catch(e){}
+ if(still){render();return}document.body.classList.add('fade');setTimeout(()=>{render();document.body.classList.remove('fade')},250)}
+
+$$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+$$('.cut [data-p]').forEach(g=>{g.addEventListener('click',()=>part(g.dataset.p));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();part(g.dataset.p)}})});
+$$('.plist button').forEach(b=>b.addEventListener('click',()=>part(b.dataset.pp)));
+$$('.seg button').forEach(b=>b.addEventListener('click',()=>season(b.dataset.s)));
+$$('.sw button').forEach(b=>b.addEventListener('click',()=>{color=b.dataset.c;cfg()}));
+$$('.pl button').forEach(b=>b.addEventListener('click',()=>{place=b.dataset.pl;cfg()}));
+
+const revealIO=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('.num').forEach(count);revealIO.unobserve(en.target)}}),{threshold:.15});
+$$('.rv').forEach(e=>revealIO.observe(e));
+
+function field(cv,make,paint){const ctx=cv.getContext('2d');const st={W:0,H:0,ps:[],vis:false,ctx};
+ const resizeRO=new ResizeObserver(()=>{const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);st.W=r.width;st.H=r.height;cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(!st.ps.length)st.ps=make(st);paint(st,0)});resizeRO.observe(cv);
+ const visIO=new IntersectionObserver(es=>{st.vis=es[0].isIntersecting});visIO.observe(cv);
+ let last=performance.now();const loop=now=>{const dt=Math.min(50,now-last);last=now;if(st.vis&&st.W&&!still)paint(st,dt);requestAnimationFrame(loop)};requestAnimationFrame(loop);return st}
+
+field($('#air'),s=>Array.from({length:110},()=>({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.8,v:.012+Math.random()*.03,w:Math.random()*6.28,c:0})),(s,dt)=>{
+ const {ctx,W,H}=s;ctx.clearRect(0,0,W,H);const k=dt/1000;
+ for(const p of s.ps){p.y-=p.v*k;p.w+=k*.6;p.x+=Math.sin(p.w)*.004*k;if(p.y<-.02){p.y=1.02;p.x=Math.random();p.c=0}
+  const px=p.x*W,py=p.y*H;if(Math.abs(px-W/2)<Math.max(28,H*.06)&&py<H*.8)p.c=1;
+  ctx.fillStyle=p.c?'rgba(134,227,171,.75)':'rgba(176,160,134,.38)';ctx.beginPath();ctx.arc(px,py,p.r,0,6.283);ctx.fill()}});
+
+field($('#dust'),s=>Array.from({length:220},()=>({x:Math.random(),y:Math.random(),r:.8+Math.random()*2.2,vx:(Math.random()-.5)*.03,vy:(Math.random()-.5)*.02})),(s,dt)=>{
+ const {ctx,W,H}=s;const k=dt/1000;ctx.clearRect(0,0,W,H);ctx.fillStyle=`rgba(122,104,80,${haze/49.9*.42})`;ctx.fillRect(0,0,W,H);
+ const n=Math.round(haze*4.2);for(let i=0;i<n&&i<s.ps.length;i++){const p=s.ps[i];p.x=(p.x+p.vx*k+1)%1;p.y=(p.y+p.vy*k+1)%1;
+  ctx.fillStyle='rgba(205,186,150,.55)';ctx.beginPath();ctx.arc(p.x*W,p.y*H,p.r,0,6.283);ctx.fill()}});
+
+render();
+}
+</script>
+</body>
+</html>
